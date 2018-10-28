@@ -10,7 +10,7 @@ https://terasakisatoshi.github.io/　
 この変更をpushしてGitHubのリポジトリに反映。編集専用のリポジトリの `Settings` というところをクリックして
 master docs/ をGitHub Pagesとするように指定する。この方法は
 
-http://mizukami234.hateblo.jp/entry/github-pages-gitbook-katex-example　
+http://mizukami234.hateblo.jp/entry/github-pages-gitbook-katex-example
 
 などのインストラクションに従う。
 
