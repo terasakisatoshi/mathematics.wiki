@@ -39,3 +39,41 @@ $ touch book.json
 ```
 
 詳細はこちら→　https://github.com/GitbookIO/plugin-katex　を参照
+
+- npm を導入
+npm を導入. NodeJSとか知っていれば導入方法はわかるはず。
+https://nodejs.org/ja/
+- gitbook を導入
+
+ターミナルを開いて任意の場所で次を一回実行。
+```
+$ npm install -g gitbook-cli
+```
+
+編集用リポジトリのルートに移動して次を実行
+
+```console
+gitbook install
+```
+
+これは初回だけ行えば良い。`node_modules` というディレクトリができるが、これはバージョン管理対象外のオブジェクトができるので
+`.gitignore` を編集して無視する。`node_modules`を追加すればOK
+
+- ビルド
+```console
+$ gitbook build . docs 
+```
+これによって `docs/index.html` などが生成される。ブラウザで開いた結果が `githubio./mathematics`上のものとして反映される。
+ただし、リモートにまだプッシュしていないのでインターネット上には反映されていない。あくまでも自分のPC上での話。
+
+- push
+
+docs の内容をプッシュする。
+
+```
+git add docs/*
+git commit -m "blabla"
+git push origin master
+```
+
+あとは　`https://terasakisatoshi.github.io/mathematics/`のような結果を得る。
