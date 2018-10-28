@@ -38,6 +38,8 @@ $ touch book.json
 }
 ```
 
+`README.md` には好きなことを書けば良い。数式などももちろんかける。
+
 詳細はこちら→　https://github.com/GitbookIO/plugin-katex　を参照
 
 - npm を導入
