@@ -76,4 +76,4 @@ git commit -m "blabla"
 git push origin master
 ```
 
-あとは　`https://terasakisatoshi.github.io/mathematics/`のような結果を得る。
+これによって`https://terasakisatoshi.github.io/mathematics/`のような結果を得る。
